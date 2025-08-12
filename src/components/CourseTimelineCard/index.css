@@ -1,0 +1,46 @@
+.course {
+  display: flex;
+  flex-direction: column;
+  font-family: Roboto;
+  padding: 20px;
+}
+.title-duration-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.duration-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.icon {
+  font-size: 25px;
+}
+.tag-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+}
+.tag-item {
+  list-style: none;
+  padding: 5px;
+  background-color: #dbe2e8;
+  color: #1e293b;
+  border-radius: 05px;
+  font-weight: bold;
+  font-size: 15px;
+  margin: 05px;
+}
+.decription {
+  color: rgb(42, 41, 41);
+  font-size: 15px;
+  font-weight: 500;
+}
+.duration {
+  font-weight: bold;
+  font-size: 17px;
+}
